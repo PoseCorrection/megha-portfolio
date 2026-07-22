@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.parcel-cache/
+
+# Kit/handoff material — not part of the deployed site
+additional-instructions/
+.DS_Store
+.env
+.env.*
+!.env.example

@@ -1,0 +1,26 @@
+{
+  "name": "megha-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A simple, interactive one-page portfolio for Megha Khandelwal.",
+  "source": "index.html",
+  "scripts": {
+    "dev": "parcel index.html",
+    "build": "parcel build index.html --dist-dir dist --public-url ./ --no-source-maps",
+    "clean": "node scripts/clean.mjs",
+    "check": "npm run verify:portability && npm run build",
+    "verify:portability": "node scripts/verify-portability.mjs"
+  },
+  "browserslist": "> 0.5%, last 2 versions, not dead",
+  "dependencies": {
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "framer-motion": "12.42.2"
+  },
+  "devDependencies": {
+    "parcel": "2.16.4"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
