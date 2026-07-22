@@ -9,16 +9,19 @@
     "build": "parcel build index.html --dist-dir dist --public-url ./ --no-source-maps",
     "clean": "node scripts/clean.mjs",
     "check": "npm run verify:portability && npm run build",
-    "verify:portability": "node scripts/verify-portability.mjs"
+    "verify:portability": "node scripts/verify-portability.mjs",
+    "deploy": "npm run build && wrangler deploy",
+    "preview": "npm run build && wrangler dev"
   },
   "browserslist": "> 0.5%, last 2 versions, not dead",
   "dependencies": {
+    "framer-motion": "12.42.2",
     "react": "19.2.7",
-    "react-dom": "19.2.7",
-    "framer-motion": "12.42.2"
+    "react-dom": "19.2.7"
   },
   "devDependencies": {
-    "parcel": "2.16.4"
+    "parcel": "2.16.4",
+    "wrangler": "4.113.0"
   },
   "engines": {
     "node": ">=20.19.0"
